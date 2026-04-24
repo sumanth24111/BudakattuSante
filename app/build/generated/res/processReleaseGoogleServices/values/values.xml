@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">872198067715</string>
+    <string name="google_api_key" translatable="false">AIzaSyDK4WQUE7PEZXATiPWF7kIfimsiKFTThlI</string>
+    <string name="google_app_id" translatable="false">1:872198067715:android:175e34a70291d266566036</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDK4WQUE7PEZXATiPWF7kIfimsiKFTThlI</string>
+    <string name="google_storage_bucket" translatable="false">budakattusante.firebasestorage.app</string>
+    <string name="project_id" translatable="false">budakattusante</string>
+</resources>

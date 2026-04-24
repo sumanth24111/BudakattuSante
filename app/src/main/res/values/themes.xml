@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme — Compose handles most theming, this covers splash/status bar -->
+    <style name="Theme.BudakattuSante" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/forest_green_dark</item>
+        <item name="android:navigationBarColor">@color/parchment_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Splash screen theme (optional, extend for API 31+ splash) -->
+    <style name="Theme.BudakattuSante.Splash" parent="Theme.BudakattuSante">
+        <item name="android:windowBackground">@color/forest_green</item>
+    </style>
+</resources>

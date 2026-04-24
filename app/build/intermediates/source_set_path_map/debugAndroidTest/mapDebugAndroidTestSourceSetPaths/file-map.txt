@@ -1,0 +1,4 @@
+com.budakattusante.test.app-androidTest-0 D:\BS\BudakattuSante\app\build\generated\res\resValues\androidTest\debug
+com.budakattusante.test.app-mergeDebugAndroidTestResources-1 D:\BS\BudakattuSante\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.budakattusante.test.app-mergeDebugAndroidTestResources-2 D:\BS\BudakattuSante\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.budakattusante.test.app-debugAndroidTest-3 D:\BS\BudakattuSante\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
